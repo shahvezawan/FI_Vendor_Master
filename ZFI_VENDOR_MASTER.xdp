@@ -1,623 +1,521 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <xdp:xdp xmlns:xdp="http://ns.adobe.com/xdp/">
   <template xmlns="http://www.xfa.org/schema/xfa-template/3.3/">
-    <?formServer defaultPDFRenderFormat acrobat9.0static?>
+    <?formServer defaultPDFRenderFormat acrobat9.0dynamic?>
     <subform name="form1" layout="tb" locale="en_US">
       <bind match="none"/>
       <pageSet>
         <pageArea name="Page1" id="Page1">
-          <contentArea x="0mm" y="0mm" w="210mm" h="297mm" name="Body"/>
+          <contentArea name="Body" x="35mm" y="18mm" w="140mm" h="261mm"/>
           <medium stock="a4" short="210mm" long="297mm"/>
         </pageArea>
       </pageSet>
-      <subform name="VendorRecord" layout="position" w="210mm" h="261mm">
+      <subform name="VendorRecord" layout="tb" w="140mm">
         <bind match="none"/>
-        <draw x="141mm" y="32mm" w="10mm" h="6mm" name="DateCaption">
-          <ui>
-            <textEdit/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Times New Roman" size="10pt"/>
-          <value>
-            <text>Date:</text>
-          </value>
-        </draw>
-        <field x="152mm" y="32mm" w="23mm" h="6mm" name="PRINT_DATE" access="readOnly">
-          <ui>
-            <textEdit multiLine="0"/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Times New Roman" size="10pt"/>
-          <value>
-            <text/>
-          </value>
-          <bind match="dataRef" ref="$record.IS_VENDOR.PRINT_DATE"/>
-        </field>
-        <draw x="30mm" y="18mm" w="150mm" h="8mm" name="Title">
-          <ui>
-            <textEdit/>
-          </ui>
-          <para hAlign="center" vAlign="middle"/>
-          <font typeface="Arial" size="14pt" weight="bold" underline="1"/>
-          <value>
-            <text>Vendor Master Data Record in SAP</text>
-          </value>
-        </draw>
-        <draw x="35mm" y="45mm" w="52mm" h="8mm" name="LabelBorder1">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="87mm" y="45mm" w="88mm" h="8mm" name="ValueBorder1">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="37mm" y="45.6mm" w="48mm" h="6.8mm" name="Label1">
-          <ui>
-            <textEdit/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="10pt" weight="bold"/>
-          <value>
-            <text>Field Heading</text>
-          </value>
-        </draw>
-        <draw x="89mm" y="45.6mm" w="84mm" h="6.8mm" name="ValueHeading">
-          <ui>
-            <textEdit/>
-          </ui>
-          <para hAlign="center" vAlign="middle"/>
-          <font typeface="Arial" size="10pt" weight="bold"/>
-          <value>
-            <text>Details / Information</text>
-          </value>
-        </draw>
-        <draw x="35mm" y="53mm" w="140mm" h="8mm" name="Row2">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="37mm" y="53.6mm" w="136mm" h="6.8mm" name="Label2">
-          <ui>
-            <textEdit/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="10pt"/>
-          <value>
-            <text>Vendor Information</text>
-          </value>
-        </draw>
-        <draw x="35mm" y="61mm" w="52mm" h="8mm" name="LabelBorder3">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="87mm" y="61mm" w="88mm" h="8mm" name="ValueBorder3">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="37mm" y="61.6mm" w="48mm" h="6.8mm" name="Label3">
-          <ui>
-            <textEdit/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="10pt"/>
-          <value>
-            <text>Vendor Code</text>
-          </value>
-        </draw>
-        <field x="89mm" y="61.9mm" w="84mm" h="6.2mm" name="VENDOR_CODE" access="readOnly">
-          <ui>
-            <textEdit multiLine="0"/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="9pt"/>
-          <value>
-            <text/>
-          </value>
-          <bind match="dataRef" ref="$record.IS_VENDOR.VENDOR_CODE"/>
-        </field>
-        <draw x="35mm" y="69mm" w="52mm" h="13mm" name="LabelBorder4">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="87mm" y="69mm" w="88mm" h="13mm" name="ValueBorder4">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="37mm" y="69.6mm" w="48mm" h="11.8mm" name="Label4">
-          <ui>
-            <textEdit/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="10pt"/>
-          <value>
-            <text>Vendor / Beneficiary Name</text>
-          </value>
-        </draw>
-        <field x="89mm" y="69.9mm" w="84mm" h="11.2mm" name="VENDOR_NAME" access="readOnly">
-          <ui>
-            <textEdit multiLine="1"/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="9pt"/>
-          <value>
-            <text/>
-          </value>
-          <bind match="dataRef" ref="$record.IS_VENDOR.VENDOR_NAME"/>
-        </field>
-        <draw x="35mm" y="82mm" w="52mm" h="10mm" name="LabelBorder5">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="87mm" y="82mm" w="88mm" h="10mm" name="ValueBorder5">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="37mm" y="82.6mm" w="48mm" h="8.8mm" name="Label5">
-          <ui>
-            <textEdit/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="10pt"/>
-          <value>
-            <text>CNIC / NTN</text>
-          </value>
-        </draw>
-        <field x="89mm" y="82.9mm" w="84mm" h="8.2mm" name="CNIC_NTN" access="readOnly">
-          <ui>
-            <textEdit multiLine="1"/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="9pt"/>
-          <value>
-            <text/>
-          </value>
-          <bind match="dataRef" ref="$record.IS_VENDOR.CNIC_NTN"/>
-        </field>
-        <draw x="35mm" y="92mm" w="52mm" h="10mm" name="LabelBorder6">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="87mm" y="92mm" w="88mm" h="10mm" name="ValueBorder6">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="37mm" y="92.6mm" w="48mm" h="8.8mm" name="Label6">
-          <ui>
-            <textEdit/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="10pt"/>
-          <value>
-            <text>STRN</text>
-          </value>
-        </draw>
-        <field x="89mm" y="92.9mm" w="84mm" h="8.2mm" name="STRN" access="readOnly">
-          <ui>
-            <textEdit multiLine="1"/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="9pt"/>
-          <value>
-            <text/>
-          </value>
-          <bind match="dataRef" ref="$record.IS_VENDOR.STRN"/>
-        </field>
-        <draw x="35mm" y="102mm" w="52mm" h="20mm" name="LabelBorder7">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="87mm" y="102mm" w="88mm" h="20mm" name="ValueBorder7">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="37mm" y="102.6mm" w="48mm" h="18.8mm" name="Label7">
-          <ui>
-            <textEdit/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="10pt"/>
-          <value>
-            <text>Mailing Address</text>
-          </value>
-        </draw>
-        <field x="89mm" y="102.9mm" w="84mm" h="18.2mm" name="MAILING_ADDRESS" access="readOnly">
-          <ui>
-            <textEdit multiLine="1"/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="9pt"/>
-          <value>
-            <text/>
-          </value>
-          <bind match="dataRef" ref="$record.IS_VENDOR.MAILING_ADDRESS"/>
-        </field>
-        <draw x="35mm" y="122mm" w="52mm" h="8mm" name="LabelBorder8">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="87mm" y="122mm" w="88mm" h="8mm" name="ValueBorder8">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="37mm" y="122.6mm" w="48mm" h="6.8mm" name="Label8">
-          <ui>
-            <textEdit/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="10pt" weight="bold"/>
-          <value>
-            <text>City</text>
-          </value>
-        </draw>
-        <field x="89mm" y="122.9mm" w="84mm" h="6.2mm" name="CITY" access="readOnly">
-          <ui>
-            <textEdit multiLine="0"/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="9pt"/>
-          <value>
-            <text/>
-          </value>
-          <bind match="dataRef" ref="$record.IS_VENDOR.CITY"/>
-        </field>
-        <draw x="35mm" y="130mm" w="52mm" h="8mm" name="LabelBorder9">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="87mm" y="130mm" w="88mm" h="8mm" name="ValueBorder9">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="37mm" y="130.6mm" w="48mm" h="6.8mm" name="Label9">
-          <ui>
-            <textEdit/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="10pt"/>
-          <value>
-            <text>Contact Number</text>
-          </value>
-        </draw>
-        <field x="89mm" y="130.9mm" w="84mm" h="6.2mm" name="CONTACT_NUMBER" access="readOnly">
-          <ui>
-            <textEdit multiLine="0"/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="9pt"/>
-          <value>
-            <text/>
-          </value>
-          <bind match="dataRef" ref="$record.IS_VENDOR.CONTACT_NUMBER"/>
-        </field>
-        <draw x="35mm" y="138mm" w="52mm" h="18mm" name="LabelBorder10">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="87mm" y="138mm" w="88mm" h="18mm" name="ValueBorder10">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="37mm" y="138.6mm" w="48mm" h="16.8mm" name="Label10">
-          <ui>
-            <textEdit/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="10pt"/>
-          <value>
-            <text>Email Address</text>
-          </value>
-        </draw>
-        <field x="89mm" y="138.9mm" w="84mm" h="16.2mm" name="EMAIL_ADDRESS" access="readOnly">
-          <ui>
-            <textEdit multiLine="1"/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="8pt"/>
-          <value>
-            <text/>
-          </value>
-          <bind match="dataRef" ref="$record.IS_VENDOR.EMAIL_ADDRESS"/>
-        </field>
-        <draw x="35mm" y="156mm" w="140mm" h="8mm" name="Row11">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="37mm" y="156.6mm" w="136mm" h="6.8mm" name="Label11">
-          <ui>
-            <textEdit/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="10pt"/>
-          <value>
-            <text>Banking Information</text>
-          </value>
-        </draw>
-        <draw x="35mm" y="164mm" w="52mm" h="10mm" name="LabelBorder12">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="87mm" y="164mm" w="88mm" h="10mm" name="ValueBorder12">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="37mm" y="164.6mm" w="48mm" h="8.8mm" name="Label12">
-          <ui>
-            <textEdit/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="10pt"/>
-          <value>
-            <text>Name of Bank</text>
-          </value>
-        </draw>
-        <field x="89mm" y="164.9mm" w="84mm" h="8.2mm" name="BANK_NAME" access="readOnly">
-          <ui>
-            <textEdit multiLine="1"/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="9pt"/>
-          <value>
-            <text/>
-          </value>
-          <bind match="dataRef" ref="$record.IS_VENDOR.BANK_NAME"/>
-        </field>
-        <draw x="35mm" y="174mm" w="52mm" h="8mm" name="LabelBorder13">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="87mm" y="174mm" w="88mm" h="8mm" name="ValueBorder13">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="37mm" y="174.6mm" w="48mm" h="6.8mm" name="Label13">
-          <ui>
-            <textEdit/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="10pt"/>
-          <value>
-            <text>Bank Account Number</text>
-          </value>
-        </draw>
-        <field x="89mm" y="174.9mm" w="84mm" h="6.2mm" name="BANK_ACCOUNT" access="readOnly">
-          <ui>
-            <textEdit multiLine="0"/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="9pt"/>
-          <value>
-            <text/>
-          </value>
-          <bind match="dataRef" ref="$record.IS_VENDOR.BANK_ACCOUNT"/>
-        </field>
-        <draw x="35mm" y="182mm" w="52mm" h="8mm" name="LabelBorder14">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="87mm" y="182mm" w="88mm" h="8mm" name="ValueBorder14">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="37mm" y="182.6mm" w="48mm" h="6.8mm" name="Label14">
-          <ui>
-            <textEdit/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="10pt"/>
-          <value>
-            <text>IBAN</text>
-          </value>
-        </draw>
-        <field x="89mm" y="182.9mm" w="84mm" h="6.2mm" name="IBAN" access="readOnly">
-          <ui>
-            <textEdit multiLine="0"/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="9pt"/>
-          <value>
-            <text/>
-          </value>
-          <bind match="dataRef" ref="$record.IS_VENDOR.IBAN"/>
-        </field>
-        <draw x="35mm" y="190mm" w="52mm" h="10mm" name="LabelBorder15">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="87mm" y="190mm" w="88mm" h="10mm" name="ValueBorder15">
-          <ui>
-            <defaultUi/>
-          </ui>
-          <value>
-            <rectangle>
-              <edge stroke="solid" thickness="0.65pt"/>
-            </rectangle>
-          </value>
-        </draw>
-        <draw x="37mm" y="190.6mm" w="48mm" h="8.8mm" name="Label15">
-          <ui>
-            <textEdit/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="10pt"/>
-          <value>
-            <text>Account Title</text>
-          </value>
-        </draw>
-        <field x="89mm" y="190.9mm" w="84mm" h="8.2mm" name="ACCOUNT_TITLE" access="readOnly">
+        <subform name="PrintHeader" layout="position" w="140mm" h="27mm">
+          <bind match="none"/>
+          <draw name="Title" x="0mm" y="0mm" w="140mm" h="8mm">
+            <ui>
+              <textEdit/>
+            </ui>
+            <para hAlign="center" vAlign="middle"/>
+            <font typeface="Arial" size="14pt" weight="bold" underline="1"/>
+            <value>
+              <text>Vendor Master Data Record in SAP</text>
+            </value>
+          </draw>
+          <draw name="DateCaption" x="106mm" y="14mm" w="10mm" h="6mm">
+            <ui>
+              <textEdit/>
+            </ui>
+            <para hAlign="left" vAlign="middle"/>
+            <font typeface="Times New Roman" size="10pt"/>
+            <value>
+              <text>Date:</text>
+            </value>
+          </draw>
+          <field name="PRINT_DATE" access="readOnly" x="117mm" y="14mm" w="23mm" h="6mm">
+            <ui>
+              <textEdit multiLine="0"/>
+            </ui>
+            <para hAlign="left" vAlign="middle"/>
+            <font typeface="Times New Roman" size="10pt"/>
+            <value>
+              <text/>
+            </value>
+            <bind match="dataRef" ref="$record.IS_VENDOR.PRINT_DATE"/>
+          </field>
+        </subform>
+        <subform name="VendorTable" layout="table" w="140mm" columnWidths="52mm 88mm">
+          <bind match="none"/>
+          <subform name="ColumnHeadings" layout="row" minH="10mm">
+            <bind match="none"/>
+            <keep intact="contentArea" next="contentArea"/>
+            <draw name="FieldHeading" h="10mm">
+              <ui>
+                <textEdit/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="10pt" weight="bold"/>
+              <value>
+                <text>Field Heading</text>
+              </value>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </draw>
+            <draw name="DetailsHeading" h="10mm">
+              <ui>
+                <textEdit/>
+              </ui>
+              <para hAlign="center" vAlign="middle"/>
+              <font typeface="Arial" size="10pt" weight="bold"/>
+              <value>
+                <text>Details / Information</text>
+              </value>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </draw>
+          </subform>
+          <subform name="Row1" layout="row" minH="10mm">
+            <bind match="none"/>
+            <keep intact="contentArea" next="contentArea"/>
+            <draw name="Label" h="10mm" colSpan="2">
+              <ui>
+                <textEdit/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="10pt"/>
+              <value>
+                <text>Vendor Information</text>
+              </value>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </draw>
+          </subform>
+          <subform name="Row2" layout="row" minH="10mm">
+            <bind match="none"/>
+            <keep intact="contentArea"/>
+            <draw name="Label" h="10mm">
+              <ui>
+                <textEdit/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="10pt"/>
+              <value>
+                <text>Vendor Code</text>
+              </value>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </draw>
+            <field name="VENDOR_CODE" access="readOnly" minH="10mm">
+              <ui>
+                <textEdit multiLine="1"/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="9pt"/>
+              <value>
+                <text/>
+              </value>
+              <bind match="dataRef" ref="$record.IS_VENDOR.VENDOR_CODE"/>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </field>
+          </subform>
+          <subform name="Row3" layout="row" minH="10mm">
+            <bind match="none"/>
+            <keep intact="contentArea"/>
+            <draw name="Label" h="10mm">
+              <ui>
+                <textEdit/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="10pt"/>
+              <value>
+                <text>Vendor / Beneficiary Name</text>
+              </value>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </draw>
+            <field name="VENDOR_NAME" access="readOnly" minH="10mm">
+              <ui>
+                <textEdit multiLine="1"/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="9pt"/>
+              <value>
+                <text/>
+              </value>
+              <bind match="dataRef" ref="$record.IS_VENDOR.VENDOR_NAME"/>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </field>
+          </subform>
+          <subform name="Row4" layout="row" minH="10mm">
+            <bind match="none"/>
+            <keep intact="contentArea"/>
+            <draw name="Label" h="10mm">
+              <ui>
+                <textEdit/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="10pt"/>
+              <value>
+                <text>CNIC / NTN</text>
+              </value>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </draw>
+            <field name="CNIC_NTN" access="readOnly" minH="10mm">
+              <ui>
+                <textEdit multiLine="1"/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="9pt"/>
+              <value>
+                <text/>
+              </value>
+              <bind match="dataRef" ref="$record.IS_VENDOR.CNIC_NTN"/>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </field>
+          </subform>
+          <subform name="Row5" layout="row" minH="10mm">
+            <bind match="none"/>
+            <keep intact="contentArea"/>
+            <draw name="Label" h="10mm">
+              <ui>
+                <textEdit/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="10pt"/>
+              <value>
+                <text>STRN</text>
+              </value>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </draw>
+            <field name="STRN" access="readOnly" minH="10mm">
+              <ui>
+                <textEdit multiLine="1"/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="9pt"/>
+              <value>
+                <text/>
+              </value>
+              <bind match="dataRef" ref="$record.IS_VENDOR.STRN"/>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </field>
+          </subform>
+          <subform name="Row6" layout="row" minH="10mm">
+            <bind match="none"/>
+            <keep intact="contentArea"/>
+            <draw name="Label" h="10mm">
+              <ui>
+                <textEdit/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="10pt"/>
+              <value>
+                <text>Mailing Address</text>
+              </value>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </draw>
+            <field name="MAILING_ADDRESS" access="readOnly" minH="10mm">
+              <ui>
+                <textEdit multiLine="1"/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="9pt"/>
+              <value>
+                <text/>
+              </value>
+              <bind match="dataRef" ref="$record.IS_VENDOR.MAILING_ADDRESS"/>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </field>
+          </subform>
+          <subform name="Row7" layout="row" minH="10mm">
+            <bind match="none"/>
+            <keep intact="contentArea"/>
+            <draw name="Label" h="10mm">
+              <ui>
+                <textEdit/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="10pt"/>
+              <value>
+                <text>City</text>
+              </value>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </draw>
+            <field name="CITY" access="readOnly" minH="10mm">
+              <ui>
+                <textEdit multiLine="1"/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="9pt"/>
+              <value>
+                <text/>
+              </value>
+              <bind match="dataRef" ref="$record.IS_VENDOR.CITY"/>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </field>
+          </subform>
+          <subform name="Row8" layout="row" minH="10mm">
+            <bind match="none"/>
+            <keep intact="contentArea"/>
+            <draw name="Label" h="10mm">
+              <ui>
+                <textEdit/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="10pt"/>
+              <value>
+                <text>Contact Number</text>
+              </value>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </draw>
+            <field name="CONTACT_NUMBER" access="readOnly" minH="10mm">
+              <ui>
+                <textEdit multiLine="1"/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="9pt"/>
+              <value>
+                <text/>
+              </value>
+              <bind match="dataRef" ref="$record.IS_VENDOR.CONTACT_NUMBER"/>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </field>
+          </subform>
+          <subform name="Row9" layout="row" minH="10mm">
+            <bind match="none"/>
+            <keep intact="contentArea"/>
+            <draw name="Label" h="10mm">
+              <ui>
+                <textEdit/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="10pt"/>
+              <value>
+                <text>Email Address</text>
+              </value>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </draw>
+            <field name="EMAIL_ADDRESS" access="readOnly" minH="10mm">
+              <ui>
+                <textEdit multiLine="1"/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="8pt"/>
+              <value>
+                <text/>
+              </value>
+              <bind match="dataRef" ref="$record.IS_VENDOR.EMAIL_ADDRESS"/>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </field>
+          </subform>
+          <subform name="Row10" layout="row" minH="10mm">
+            <bind match="none"/>
+            <keep intact="contentArea" next="contentArea"/>
+            <draw name="Label" h="10mm" colSpan="2">
+              <ui>
+                <textEdit/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="10pt"/>
+              <value>
+                <text>Banking Information</text>
+              </value>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </draw>
+          </subform>
+          <subform name="Row11" layout="row" minH="10mm">
+            <bind match="none"/>
+            <keep intact="contentArea"/>
+            <draw name="Label" h="10mm">
+              <ui>
+                <textEdit/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="10pt"/>
+              <value>
+                <text>Name of Bank</text>
+              </value>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </draw>
+            <field name="BANK_NAME" access="readOnly" minH="10mm">
+              <ui>
+                <textEdit multiLine="1"/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="9pt"/>
+              <value>
+                <text/>
+              </value>
+              <bind match="dataRef" ref="$record.IS_VENDOR.BANK_NAME"/>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </field>
+          </subform>
+          <subform name="Row12" layout="row" minH="10mm">
+            <bind match="none"/>
+            <keep intact="contentArea"/>
+            <draw name="Label" h="10mm">
+              <ui>
+                <textEdit/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="10pt"/>
+              <value>
+                <text>Bank Account Number</text>
+              </value>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </draw>
+            <field name="BANK_ACCOUNT" access="readOnly" minH="10mm">
+              <ui>
+                <textEdit multiLine="1"/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="9pt"/>
+              <value>
+                <text/>
+              </value>
+              <bind match="dataRef" ref="$record.IS_VENDOR.BANK_ACCOUNT"/>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </field>
+          </subform>
+          <subform name="Row13" layout="row" minH="10mm">
+            <bind match="none"/>
+            <keep intact="contentArea"/>
+            <draw name="Label" h="10mm">
+              <ui>
+                <textEdit/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="10pt"/>
+              <value>
+                <text>IBAN</text>
+              </value>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </draw>
+            <field name="IBAN" access="readOnly" minH="10mm">
+              <ui>
+                <textEdit multiLine="1"/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="9pt"/>
+              <value>
+                <text/>
+              </value>
+              <bind match="dataRef" ref="$record.IS_VENDOR.IBAN"/>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </field>
+          </subform>
+          <subform name="Row14" layout="row" minH="10mm">
+            <bind match="none"/>
+            <keep intact="contentArea"/>
+            <draw name="Label" h="10mm">
+              <ui>
+                <textEdit/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="10pt"/>
+              <value>
+                <text>Account Title</text>
+              </value>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </draw>
+            <field name="ACCOUNT_TITLE" access="readOnly" minH="10mm">
+              <ui>
+                <textEdit multiLine="1"/>
+              </ui>
+              <para hAlign="left" vAlign="middle"/>
+              <font typeface="Arial" size="9pt"/>
+              <value>
+                <text/>
+              </value>
+              <bind match="dataRef" ref="$record.IS_VENDOR.ACCOUNT_TITLE"/>
+              <border>
+                <edge stroke="solid" thickness="0.65pt"/>
+              </border>
+              <margin leftInset="2mm" rightInset="2mm" topInset="1.5mm" bottomInset="1.5mm"/>
+            </field>
+          </subform>
+        </subform>
+        <field name="BLOCK_TEXT" access="readOnly" w="140mm" minH="11.5mm">
           <ui>
             <textEdit multiLine="1"/>
-          </ui>
-          <para hAlign="left" vAlign="middle"/>
-          <font typeface="Arial" size="9pt"/>
-          <value>
-            <text/>
-          </value>
-          <bind match="dataRef" ref="$record.IS_VENDOR.ACCOUNT_TITLE"/>
-        </field>
-        <field x="35mm" y="204.5mm" w="140mm" h="7mm" name="BLOCK_TEXT" access="readOnly">
-          <ui>
-            <textEdit multiLine="0"/>
           </ui>
           <para hAlign="left" vAlign="middle"/>
           <font typeface="Arial" size="10pt" weight="bold"/>
@@ -625,8 +523,9 @@
             <text/>
           </value>
           <bind match="dataRef" ref="$record.IS_VENDOR.BLOCK_TEXT"/>
+          <margin topInset="4.5mm"/>
         </field>
-        <draw x="35mm" y="215mm" w="140mm" h="7mm" name="Footer">
+        <draw name="Footer" w="140mm" minH="10.5mm">
           <ui>
             <textEdit/>
           </ui>
@@ -635,6 +534,7 @@
           <value>
             <text>This system-generated vendor record does not require a signature.</text>
           </value>
+          <margin topInset="3.5mm"/>
         </draw>
       </subform>
     </subform>
